@@ -1,5 +1,13 @@
 # EmployeeOps – HR Operations Platform
 
+## 🚀 Live Demo
+
+- Frontend: https://employee-ops-eight.vercel.app
+- Backend API: https://employeeops-api.onrender.com
+- Health Check: https://employeeops-api.onrender.com/api/v1/health
+
+> EmployeeOps is a multi-tenant HR operations platform featuring authentication, role-based access control, employee management, attendance, leave workflows, and HR operations.
+
 EmployeeOps is a modern HR operations platform designed to streamline employee management, leave management, attendance tracking, approvals, document management, notifications, and employee workflows.
 
 The platform focuses on simplifying day-to-day HR operations through a centralized system with role-based access control, organization-level data isolation, and structured approval workflows.
